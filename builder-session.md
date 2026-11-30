@@ -93,11 +93,14 @@ Re-score: E 5 | L 5 | R 5 | F 4 | T 5 = **24/25**. Chosen line.
 5. #9: 22/25 — "I updated the app, accepted the cookies, proved I'm not a robot, and the meeting still asked who I was."
    (tied #27 at 22/25: "I double-booked myself against myself, and I won, so I'm not coming.")
 
-## Verification (to be filled after runs)
+## Verification
 
-- Run 1 sha256: (pending)
-- Run 2 sha256: (pending)
-- Determinism: (pending)
-- Char count / byte count: (pending)
-- Repo: (pending)
-- Pushed commit sha: (pending)
+- Chosen line (114 chars, ≤140, no trailing newline): "After three updates and a captcha, the meeting asked me to prove I'm not a robot, and honestly I'm no longer sure."
+- Run 1 sha256: `c3d2437ed079e38a926d010325297090e7cdc7619dc34c39ade531a7b9c8cf30`
+- Run 2 sha256: `c3d2437ed079e38a926d010325297090e7cdc7619dc34c39ade531a7b9c8cf30`
+- Determinism: byte-identical across both runs (same sha256, 114 bytes each).
+- Repo: https://github.com/nexrodestro/nexro-excuse-meeting (public, created 2026-11-30T16:11:40Z, after opening 2026-11-30T16:00:00Z)
+- Pushed commit sha: `7d7ecee76fd9e197f191bf033cf9d473820d7368` (branch main)
+- History: `dc3a1af` anchor (drand round 34417131) → `4c2576e` LICENSE: MIT → `7d7ecee` work commit
+- Repo About: homepage = https://make.fun/competitions/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334, topic = makefun
+- Stopped after pushing per instructions — no bundle / check / submit run by this session.
